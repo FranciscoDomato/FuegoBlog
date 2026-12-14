@@ -1,0 +1,6 @@
+[submodule "FuegoBlogFront"]
+	path = FuegoBlogFront
+	url = https://github.com/FranciscoDomato/FuegoBlogFront.git
+[submodule "FuegoBlogBack"]
+	path = FuegoBlogBack
+	url = https://github.com/FranciscoDomato/FuegoBlogBack.git
